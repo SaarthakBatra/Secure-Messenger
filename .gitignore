@@ -1,0 +1,37 @@
+# Public repo .gitignore — dev scaffolding is excluded
+# Dev-only AI scaffolding (NEVER commit to public)
+.agent/
+.antigravity/
+brain/
+**/*-prompt.md
+**/*-agent.md
+**/*.temp/
+**/_temp/
+**/_resources/
+MAINTENANCE.md
+"Git Dual Repo Maintanence.md"
+# Build outputs
+.gemini/
+Output/
+_temp/
+node_modules/
+jspm_packages/
+.pnp/
+.pnp.js
+# Flutter and Mobile Build outputs
+.dart_tool/
+build/
+.pub-cache/
+.pub/
+android/app/protobuf
+ios/.symlinks
+ios/Pods
+ios/Flutter/Flutter.podspec
+ios/Flutter/Flutter.framework
+# Firebase
+.firebase/
+.firebaserc
+firebase.json
+# Environment Configs
+.env*
+!.env.example
